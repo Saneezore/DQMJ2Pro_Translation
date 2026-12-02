@@ -6,7 +6,7 @@ This fork of Ceris White's Joker 2 Professional repository includes a completed 
 
 [Patcher Program](https://github.com/Saneezore/DQMJ2Pro_Translation/releases) with friendly user interface for patching your legally obtained rom. Select your rom, check which patch options you want, then run the program.<br>
 <img src="./Database/GUI_Patcher/gui.png" width="300"><br>
-Additionally, a [web-based patcher](https://mistpatcher.cherrymint.live/) has been provided by Ceris White. **<< Recommended for Android/iOS users**
+Additionally, a [web-based patcher](https://saneezore.github.io/DQMJ2P_MistPatcher/) has been provided by Ceris White. **<< Recommended for Android/iOS users**
 
 Database of Monster [Synthesis](https://saneezore.github.io/DQMJ2Pro_Translation/Database/synthesis_database.html) Recipes.<br>
 (New custom Synthesis Recipes are at the bottom of the list)<br>
