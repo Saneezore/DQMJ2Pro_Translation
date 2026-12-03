@@ -1,4 +1,4 @@
-###[Now supporting Retro Achievements!](<https://retroachievements.org/game/31551>). Big thank you to Gudra.
+### [Now supporting Retro Achievements!](<https://retroachievements.org/game/31551>). Big thank you to Gudra.
 
 ### [F.A.Q](Guide/faq.md)
 
