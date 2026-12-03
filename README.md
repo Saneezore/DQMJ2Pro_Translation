@@ -1,4 +1,4 @@
-###[Now supporting Retro Achievements!](<https://retroachievements.org/game/31551>)
+###[Now supporting Retro Achievements!](<https://retroachievements.org/game/31551>). Big thank you to Gudra.
 
 ### [F.A.Q](Guide/faq.md)
 
@@ -27,6 +27,7 @@ Stock R4 firmware may or may not play well with the patch, depending on your par
 - Optional QOL and gameplay changes have be provided.
 - Game databases have been provided for synthesis, traits, skills and resistances.
 - Game randomiser, with rank/family/size filtering, XP randomisation, and challenge options.
+- [Retro Achivements](<https://retroachievements.org/game/31551>)
 
 <details>
 <summary><h3>Known Issues</h3></summary>
@@ -44,7 +45,8 @@ Stock R4 firmware may or may not play well with the patch, depending on your par
 - Ceris White: Creation of the python toolkit used for ROM modification and English text injection.
 - Saneezore: Creation of the Patcher graphic user interface.
 - Mow: Implementation of the overlay 4 anti-piracy patch.
-- WireOn: Whose work on their [DQMJ2 randomiser](https://github.com/Wire0n-misc/dqmj2-randomizer) was adapted for this project.<br>
+- WireOn: Whose work on their [DQMJ2 randomiser](https://github.com/Wire0n-misc/dqmj2-randomizer) was adapted for this project.
+- Gudra: Creation of the [Retro Achievements set](<https://retroachievements.org/game/31551>)<br>
 
 **Translation and Localisation:**
 - Ceris White, Ilario, Reflex: Importing of existing English text and translation of game menus.
