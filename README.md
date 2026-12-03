@@ -1,4 +1,4 @@
-### [Now supporting Retro Achievements!](<https://retroachievements.org/game/31551>). Big thank you to Gudra.
+### [Now supporting Retro Achievements!](<https://retroachievements.org/game/31551>) Big thank you to Gudra.
 
 ### [F.A.Q](Guide/faq.md)
 
@@ -27,7 +27,7 @@ Stock R4 firmware may or may not play well with the patch, depending on your par
 - Optional QOL and gameplay changes have be provided.
 - Game databases have been provided for synthesis, traits, skills and resistances.
 - Game randomiser, with rank/family/size filtering, XP randomisation, and challenge options.
-- [Retro Achivements](<https://retroachievements.org/game/31551>)
+- [Retro Achievements](<https://retroachievements.org/game/31551>)
 
 <details>
 <summary><h3>Known Issues</h3></summary>
