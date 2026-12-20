@@ -5,14 +5,7 @@ permissions:
 
 on:
   push:
-    tags:
-      - "gui-v*"
-  workflow_dispatch:
-    inputs:
-      release_tag:
-        description: "Release tag to upload to, e.g. gui-v1.3.4"
-        required: true
-        default: "gui-v1.3.4"
+    branches: [fix/win7-134-hotfix]
 
 jobs:
   windows-legacy:
@@ -23,7 +16,7 @@ jobs:
       - name: Checkout selected tag/ref
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.inputs.release_tag || github.ref_name }}
+          ref: ${{ github.sha }}
 
       - name: Read patcher version
         id: version
@@ -159,14 +152,11 @@ jobs:
             --add-data "Database/GUI_Patcher/GUI/randomizer;randomizer" `
             Database/GUI_Patcher/GUI/patcher_gui.py
 
-      - name: Rename Windows Legacy release asset
-        shell: pwsh
-        run: |
-          New-Item -ItemType Directory -Force release-assets
-          Copy-Item dist/DQMJ2Patcher-Windows-Legacy.exe "release-assets/DQMJ2PPatcher-${{ steps.version.outputs.version }}-windows-legacy.exe"
-
-      - name: Upload Windows Legacy exe to release
+      - name: Publish Windows 7 hotfix prerelease
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ github.event.inputs.release_tag || github.ref_name }}
-          files: release-assets/DQMJ2PPatcher-${{ steps.version.outputs.version }}-windows-legacy.exe
+          tag_name: gui-v1.3.4-win7-hotfix
+          name: v1.3.4 Windows 7 hotfix
+          prerelease: true
+          files: dist/DQMJ2Patcher-Windows-Legacy.exe
+          fail_on_unmatched_files: true

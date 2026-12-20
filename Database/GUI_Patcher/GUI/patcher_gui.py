@@ -246,7 +246,13 @@ class QueueWriter:
 
 class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
     def __init__(self):
-        super().__init__()
+        self.dnd_available = TKDND_AVAILABLE
+        try:
+            super().__init__()
+        except RuntimeError as exc:
+            if not TKDND_AVAILABLE or not hasattr(self, 'tk') or 'tkdnd' not in str(exc).lower():
+                raise
+            self.dnd_available = False
         configure_linux_appimage_scaling(self)
         self.title(f"DQMJ2P Translation Patcher v{PATCHER_VERSION}")
         self.geometry("760x620")
@@ -322,7 +328,7 @@ class App((TkinterDnD.Tk if TKDND_AVAILABLE else tk.Tk)):
         self.rom_entry.grid(row=1, column=1, sticky="ew", **pad)
         ttk.Button(frm, text="Browse", command=self.browse_rom).grid(row=1, column=2, **pad)
 
-        if TKDND_AVAILABLE:
+        if self.dnd_available:
             for widget in (self.drop_box, self.rom_entry):
                 widget.drop_target_register(DND_FILES)
                 widget.dnd_bind("<<Drop>>", self.handle_rom_drop)
